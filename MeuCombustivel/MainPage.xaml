@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MeuCombustivel.MainPage"
+             Title="Calculo de Combustivel">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+            <Label Text="Qual o preço do etanol" WidthRequest="300" VerticalOptions="Center" HorizontalOptions="Center"/>
+            <Entry x:Name="txt_etanol" WidthRequest="300" Placeholder="R$ Etanol"/>
+            <Label Text="Qual o preço daa gasolina" WidthRequest="300" VerticalOptions="Center" HorizontalOptions="Center"/>
+            <Entry x:Name="txt_gasolina" WidthRequest="300" Placeholder="R$ Gasolina"/>
+            <Button x:Name="Calcular" Text="Qual compensa mais?" WidthRequest="300" Clicked="Calcular_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
